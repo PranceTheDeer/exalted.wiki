@@ -14,6 +14,9 @@ Crafting is going to use an adaptation of the sorcerous working rules instead of
 
 In order to alleviate the feeling of buying lame charms (particularly for Solars) any charm that is deemed to be lame enough will be made free to acquire, so long as you're buying it as a prerequisite for another charm. The current list of charms that are free are:
 
+### Player Characters
+Players will be able to play Solars, Lunars, or Dragonblooded. 
+Solars and Lunars will be essence 3 while Dragonblooded will be Essence 4. Appropriate amounts of xp will be given out for the character creation process in order to make that happen.
 
 ## Setting
 
