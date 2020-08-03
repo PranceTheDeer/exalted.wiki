@@ -1,10 +1,36 @@
-# Welcome to the Exalted wiki!
+# Welcome to the Prance Exalted Campaign wiki!
 
-This wiki exists in order to keep track of the houserules and goals of the current round of Exalted. This should be the one-stop shop for all things lore, rules, and session notes too. There's even an opportunity to create images and art for the pages too.
+This wiki exists in order to keep track of everything related to the current round of Exalted. It has all campaign information, houserules, and probably even schedule stuff in the future. I wanted this stuff to not just be locked to google docs but public and accessible.
+
+## Goals
+
+The goals for this campaign are thus
+
+* Ensure everyone has fun
+* Create a collaborative story together
+
+My personal, storyteller goals are
+* Feature elements of personality personified, like Psychonauts
+* Feature storyteller characters of diverse orientations, ethnicities, and background
+* Feature supernatural elements that fit in line with characters of myth and legend
+
+## Campaign Style
+
+This campaign will be run in a style different from the last one. Previously the campaign was a series of sequential sessions. This campaign will be run in a Westmarches style. It comes with many differences.
+
+### Sessions
+
+The key differences are when sessions happen and who is a part of them.
+
+* Players set the schedule for sessions
+* Players determine the goal of the session in advance
+* Players opt-in to scheduled sessions
+
+Basically, if Player X wants to go explore the coastal spires, they let everyone know and pick a time. As long as I'll be available for that time and willing (and it's at least a week in advance) then the session will take place at that time. In the meantime, any other player can opt to join in for that session and it's not a big deal if they don't make it.
 
 ## Houserules
 
-Whenever combat happens, it'll be with a maximum of 1v1 or 2v2 combatants.
+Whenever combat happens, it'll be with a maximum of 1v1 or 2v2 combatants. Maybe this'll change as time goes on and people are more comfortable.
 
 * Combat with more than this number of combatants takes too long
 * The action economy gets pretty silly with more than this many combatants
@@ -24,16 +50,5 @@ This campaign will take place in the West of Creation with an emphasis on tropic
 
 I want the setting to be an important player in this campaign, not just the people living there. To that end, expect more of the survival aspects of the game to be recognized and used.
 
-## Goals
-
-The goals for this campaign are thus
-
-* Ensure everyone has fun
-* Create a collaborative story together
-
-My personal, storyteller goals are
-* Feature elements of personality personified, like Psychonauts
-* Feature storyteller characters of diverse orientations, ethnicities, background
-* Feature supernatural elements that fit in like with characters of myth and legend
-
+For more info, check out [[Setting]]
 

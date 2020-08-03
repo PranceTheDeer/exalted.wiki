@@ -1,1 +1,1 @@
-[[Home]] [[Ideas]]
+[[Home]] [[Ideas]] [[Setting]]
