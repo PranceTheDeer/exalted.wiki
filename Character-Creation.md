@@ -31,6 +31,13 @@ Essence 4 is at 150xp (instead of 150)
 
 Essence 5 is at 250xp (instead of 300)
 
+## Lame Charms
+
+Solars unfortunately have a lot of lame charms that are bloated and underwhelming. If you come across any that you think fit this description, let me know and we can make those charms free.
+
+### List of Lame Charms
+
+
 # Dragonblooded
 
 Coming soon
