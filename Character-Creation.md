@@ -4,14 +4,14 @@ This page details what you'll need to do in order to make a character for this c
 
 # FAQ
 
-*Q.* Why can't I just use my existing Solar character sheet from the previous campaign?
+**Q.** Why can't I just use my existing Solar character sheet from the previous campaign?
 
-*A.* I want both new and old characters alike to have a level playing field to start. Not to mention I gave out xp like it was going out of style in the last campaign. I don't want to have huge discrepencies in player agency just because someone either didn't play in the last campaign or wants to make a new character.
+**A.** I want both new and old characters alike to have a level playing field to start. Not to mention I gave out xp like it was going out of style in the last campaign. I don't want to have huge discrepencies in player agency just because someone either didn't play in the last campaign or wants to make a new character.
 
 
-*Q.* Can I use the custom artifacts I found in the last campaign?
+**Q.** Can I use the custom artifacts I found in the last campaign?
 
-*A.* Yes! Just be sure to pay for them with merits of course. I've even placed all of those for viewing at the [[Artifacts]] page.
+**A.** Yes! Just be sure to pay for them with merits of course. I've even placed all of those for viewing at the [[Artifacts]] page.
 
 
 # Solars
@@ -24,8 +24,11 @@ If you're making a Solar character, you'll be making use of the experienced Sola
 * You get 18 Bonus Points (instead of 15)
 
 Additionally, to increase your permanent essence, you need to reach 50xp less than what is written on page 179.
+
 Essence 3 is at 75 xp (instead of 125)
+
 Essence 4 is at 150xp (intead of 150)
+
 Essence 5 is at 250xp (instead of 300)
 
 # Dragonblooded
