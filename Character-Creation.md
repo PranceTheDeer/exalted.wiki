@@ -40,11 +40,25 @@ Solars unfortunately have a lot of lame charms that are bloated and underwhelmin
 
 # Dragonblooded
 
-Coming soon
+If you're making a Dragonblooded character, use the default Dragonblooded rules on page 136 in the Dragonblooded book. These rules already allow for a veteran Dragonblooded character by default.
 
 # Lunars
 
-Coming soon
+If you're making a Lunar character, you'll be making use of the Lunar character creation rules on page 112. You'll want to enhance them with the Grizzled Veterans rules on page 114. Here are the net changes:
+
+* Your permanent Essence starts at 2 (instead of 1)
+* You get 13 dots for Merits (instead of 10)
+* You get 20 charms (instead of 15)
+* You get 18 Bonus Points (instead of 15)
+
+Additionally, to increase your permanent essence, you need to reach 50xp less than what is written on page 136.
+
+Essence 3 is at 75 xp (instead of 125)
+
+Essence 4 is at 150xp (instead of 150)
+
+Essence 5 is at 250xp (instead of 300)
+
 
 
 
