@@ -6,7 +6,7 @@ This page details what you'll need to do in order to make a character for this c
 
 **Q.** Why can't I just use my existing Solar character sheet from the previous campaign?
 
-**A.** I want both new and old characters alike to have a level playing field to start. Not to mention I gave out xp like it was going out of style in the last campaign. I don't want to have huge discrepencies in player agency just because someone either didn't play in the last campaign or wants to make a new character.
+**A.** I want both new and old characters alike to have a level playing field to start. Not to mention I gave out xp like it was going out of style in the last campaign. I don't want to have huge discrepancies in player agency just because someone either didn't play in the last campaign or wants to make a new character.
 
 
 **Q.** Can I use the custom artifacts I found in the last campaign?
@@ -16,7 +16,7 @@ This page details what you'll need to do in order to make a character for this c
 
 # Solars
 
-If you're making a Solar character, you'll be making use of the experienced Solar character creation rules on page 126. This is for characters who are beyond their first forray into being Exalted and have an adventure or two under their belts. Here are the net changes as a result:
+If you're making a Solar character, you'll be making use of the experienced Solar character creation rules on page 126. This is for characters who are beyond their first foray into being Exalted and have an adventure or two under their belts. Here are the net changes as a result:
 
 * Your permanent Essence starts at 2 (instead of 1)
 * You get 13 dots for Merits (instead of 10)
@@ -27,7 +27,7 @@ Additionally, to increase your permanent essence, you need to reach 50xp less th
 
 Essence 3 is at 75 xp (instead of 125)
 
-Essence 4 is at 150xp (intead of 150)
+Essence 4 is at 150xp (instead of 150)
 
 Essence 5 is at 250xp (instead of 300)
 
