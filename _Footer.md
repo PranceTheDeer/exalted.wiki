@@ -1,1 +1,1 @@
-[[Home]] [[Ideas]] [[Setting]]
+[[Home]] [[Ideas]] [[Setting]] [[Character Creation]]
