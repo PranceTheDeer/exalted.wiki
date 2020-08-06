@@ -31,6 +31,8 @@ Essence 4 is at 150xp (instead of 150)
 
 Essence 5 is at 250xp (instead of 300)
 
+Use the [character sheet here](http://mrgone.rocksolidshells.com/pdf/Exalted/Exalted3rdED_2-Pagev3_Interactive.pdf)
+
 ## Lame Charms
 
 Solars unfortunately have a lot of lame charms that are bloated and underwhelming. If you come across any that you think fit this description, let me know and we can make those charms free.
@@ -41,6 +43,8 @@ Solars unfortunately have a lot of lame charms that are bloated and underwhelmin
 # Dragonblooded
 
 If you're making a Dragonblooded character, use the default Dragonblooded rules on page 136 in the Dragonblooded book. These rules already allow for a veteran Dragonblooded character by default.
+
+Use the [character sheet here](http://mrgone.rocksolidshells.com/pdf/Exalted/Exalted3rdED_2-Page_DragonBloodedv2_Interactive.pdf)
 
 # Lunars
 
@@ -58,6 +62,8 @@ Essence 3 is at 75 xp (instead of 125)
 Essence 4 is at 150xp (instead of 150)
 
 Essence 5 is at 250xp (instead of 300)
+
+Use the [character sheet here](http://mrgone.rocksolidshells.com/pdf/Exalted/Exalted3rdED_2-Page_Lunars_Interactive.pdf)
 
 
 
