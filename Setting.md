@@ -1,9 +1,9 @@
 # Setting Ideas
 
-The setting has been decided! We're going with Wu Jian as the place to be.
+The setting has been decided! We're going with Wu Jian as the place to be. This page contains the pitch for the setting. For gameplay details visit [[Wu Jian]].
 
 
-# Wu Jian
+# Wu Jian Overview
 
 This huge, lawless city is stuffed to the brim with things to find. The city is sprawling and filled with buildings built over centuries often over the top of what was there already. The Realm has a presence here but it's tenuous at best. There's a little bit of everything going on here.
 
@@ -24,4 +24,10 @@ Wu Jian is dense and difficult to get around, but also old and filled to the bri
 * The people here are in need of succor and you're the one to bring it
 * The thrill of so many different things going on at once is just the excitement your life needed
 * The island it resides on, while dangerous, is the perfect place to find a challenge
+
+
+
+
+
+
 

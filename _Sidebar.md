@@ -1,4 +1,4 @@
 * [[Home]]
 * [[Setting]]
-* [[Character Creation]]
+* [[Character-Creation]]
 * [[Artifacts]]
