@@ -1,34 +1,40 @@
 # Docks
 
-All of the legal shipping to and from Wu Jian finds its way in the sprawling Docks and Harbor district. And a decent chunk of the illegal shipping too.  Warehouses to store goods, teamsters to haul goods, protection for incoming tourists, fishermen to get the new hauls of the day, offices to keep records on all things, and Dynast offices to greet and ensure safe passage for arriving members of note. During the day, the docks are bustling with commotion, but during the night many of the crew retire to their ships, likely after attending the bars and illicit establishments of the land.
+All of the legal shipping to and from Wu Jian must pass through the Docks of the Harbor district. The sheer cliff walls that comprise most of the island make any other point of entry near impossible. For this reason, even a decent chunk of the illegal shipping must pass through docks all the same.  
+
+Common sites in the docks district include warehouses to store goods, teamsters hauling goods and sundries, mercenaries offering protection for tourists, fishermen hawking fish or setting out to sea, offices keeping tabs on the trade of the city, and walled Dynast enclaves for friends of the Realm. During the day, the docks are bustling with commotion. During the night, the sounds of drunken revelry fill the air from the many docked ships and sailor friendly bars. 
 
 ## Features
 
 * Countless ships coming and going each day
-* Realm tribute ships departing each day
-* Dynasts arriving and leaving on important business
-* Fortune telling
-* Many places to buy food
-* Seafood for sale
-* Imported foods for sale
-* Constant crowds at seemingly all times of the day
+* Realm tribute ships departing regularly
+* Dynasts arriving and leaving irregularly
 * Fortune tellers
+* Many food vendors
+* Fresh (and no so fresh) seafood aplenty
+* Imported goods from all over Creation
+* Perpetually crowded
+
 
 ## Notable places
 
 ### The Raw Marlin
 
-A gross bar that gets the job done. By all accounts it's one of the nicer bars in Wu Jian's docks but it's still really gross. The art for the place features a marlin spearing a man and an angry expression.
+A gross bar that gets the job done. By all accounts it's one of the nicer bars in Wu Jian's docks but it's a low bar to clear. Above the door hangs a wooden carving depicting a marlin spearing a man.
 
 ### (Hidden) Guild Meetup
 
-Somewhere in the docks members of the Guild manage to meet up. More unclear than the location of this spot is what they do there. Are they keeping tabs on all comings and goings of Wu Jian? Is it a place to store inventory? It's unclear.
+Somewhere in the docks members of the Guild meet in secret. Even more unclear than the location is what they do there. 
 
 ### Peleps Enclave
 
-The realm's navy use Wu Jian mostly as a safe stop before venturing further west. All the same there are still impressive ships docked here from time to time. The Enclave sits adjacent to the regular commercial docks and is entirely walled in. Inside the walls there are accommodations for Dynasts of note in the form of cottages, several buildings for administration, and barracks housing for servants, slaves, and soldiers alike.  The Enclave also features a drydock mostly for making repairs, but if occasionally a ship can be made here too.
+The realm's navy see Wu Jian as a convenient place to pit stop before venturing further west. The presence of House Peleps is often light, keeping a few crews on hand to ensure passing vessels are kept in ship shape. But larger, more impressive fleets have been known to appear from time to time. 
+
+The Enclave itself sits adjacent to the normal, commercial docks and is entirely walled in. Inside the walls are cottage accommodations for Dynasts, several office buildings for administration, and barracks housing for servants, slaves, and soldiers alike.  For ships, the Enclave features a drydock primarily for making repairs, but new vessels are made here once in a blue moon.
 
 ### Vneef Enclave
 
-The realm's merchant navy  of House Vneef has the sole responsibility of bringing tribute back to the Realm. In Wu Jian, their enclave exists primarily for this purpose, but it isn't soley for the storage and transport of Jade from Wu Jian. Goods from all number of regions are often stored here in Wu Jian as one of the many stops during their journey to the realm.  House Vneef has many, many warehouses here with all manner of goods inside. While all of the warehouses are guarded, some are guarded more than others. Particularly anywhere large sums of Jade are held.  The enclave features warehouses, housing accommodations, a drydock, administrative buildings, and a vault for important goods.
+The realm's merchant navy  of House Vneef holds the lucrative responsibility of bringing tribute back to the Realm. In Wu Jian, their enclave exists primarily to bring back Wu Jian's tribute, but the central location makes it a great holding place for many Vneef ships from more distant holdings. As a result, goods from many more regions are stored here as one of their stops en route to the Blessed Isle.  
+
+House Vneef has many, many warehouses here to hold the myriad goods. While all of the warehouses are guarded, not all are guarded equally. A large guard presence is almost always an indicator that something of significant value to the Realm is being held.  In addition, the enclave also housing accommodations, a drydock, administrative buildings, and when a warehouse won't cut it, a vault for the most important goods.
 
